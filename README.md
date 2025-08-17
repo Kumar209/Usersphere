@@ -15,7 +15,7 @@ Here’s a glimpse of the Kumar Shoes Store in action! The application features 
 
 ### 🌐 Live Demo URL
 This application is now live! You can view it here:
-[**View Live Demo**](https://kumarshoes-estoree.netlify.app/)
+[**View Live Demo**](https://usersphere.netlify.app/)
 
 ---
 
